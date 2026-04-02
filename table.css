@@ -1,0 +1,124 @@
+/* Mengambil font lucu dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@800&display=swap');
+
+/* --- TAMPILAN HALAMAN UTAMA --- */
+body {
+    /* Warna latar kuning cerah dengan motif polkadot ala komik Pop-Art */
+    background-color: #ffde59;
+    background-image: radial-gradient(#ff9a9e 20%, transparent 20%);
+    background-size: 30px 30px; 
+    font-family: 'Nunito', sans-serif;
+    color: #000;
+    text-align: center;
+    padding: 40px 20px;
+    /* Mengubah kursor mouse menjadi telapak kucing! */
+    cursor: url('https://cdn-icons-png.flaticon.com/32/1864/1864514.png'), auto; 
+}
+
+/* --- JUDUL HALAMAN (Dibuat melayang/animasi) --- */
+#judul {
+    font-family: 'Fredoka One', cursive;
+    font-size: 30pt;
+    background-color: #ff66c4; /* Pink neon */
+    color: white;
+    padding: 15px 30px;
+    border: 5px solid #000; /* Garis tepi tebal ala komik */
+    border-radius: 15px;
+    box-shadow: 8px 8px 0px #000; /* Bayangan tebal padat */
+    display: inline-block;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    /* Efek animasi melayang tanpa henti */
+    animation: floating 3s ease-in-out infinite; 
+}
+
+/* Kunci animasi melayang */
+@keyframes floating {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(2deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* --- KOTAK TABEL UTAMA --- */
+table {
+    background-color: #fff;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 6px solid #000;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 15px 15px 0px #000; /* Bayangan tabel tebal 3D */
+    margin: 0 auto;
+}
+
+/* Garis pembatas sel tabel */
+td {
+    border-bottom: 4px solid #000;
+    border-right: 4px solid #000;
+    padding: 25px;
+    vertical-align: middle;
+}
+
+/* Menghilangkan garis ekstra di tepi kanan dan bawah agar rapi */
+tr td:last-child { border-right: none; }
+tr:last-child td { border-bottom: none; }
+
+/* --- HEADER TABEL (Baris Paling Atas) --- */
+tr:first-child {
+    background-color: #00e5ff; /* Cyan/Biru neon terang */
+}
+
+#jdl {
+    font-family: 'Fredoka One', cursive;
+    color: #000;
+    font-size: 22px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* --- EFEK GAMBAR KUCING --- */
+td img {
+    border: 5px solid #000;
+    border-radius: 15px;
+    box-shadow: 6px 6px 0px #000;
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55); /* Animasi memantul (bouncy) */
+}
+
+/* Gambar membesar, miring, dan bayangannya berubah jadi pink saat disentuh mouse! */
+td img:hover {
+    transform: scale(1.15) rotate(-6deg);
+    box-shadow: 12px 12px 0px #ff66c4;
+}
+
+/* --- TIPOGRAFI TEKS PROFIL --- */
+#member {
+    color: #ff3838; /* Merah terang */
+    font-family: 'Fredoka One', cursive;
+    font-size: 16px;
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+/* Kotak untuk isi teks */
+#mnama, #mposisi, #mtgl, #msub {
+    background-color: #e1ff00; /* Kuning stabilo */
+    color: #000;
+    border: 3px solid #000;
+    border-radius: 10px;
+    padding: 6px 12px;
+    box-shadow: 4px 4px 0px #000;
+    font-weight: 800;
+    text-transform: capitalize;
+    transition: all 0.2s;
+    margin-bottom: 10px;
+}
+
+/* Teks melompat dan berubah warna saat disentuh */
+#mnama:hover, #mposisi:hover, #mtgl:hover, #msub:hover {
+    background-color: #ff66c4;
+    color: #fff;
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0px #000;
+}
